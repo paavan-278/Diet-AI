@@ -1,3 +1,4 @@
+
 from fastapi import FastAPI
 from database import Base, engine
 from authentication.route.route import router as authrouter
